@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "dafeiyu-normal",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "canvasWidth": 1752,
   "canvasHeight": 2336,
   "headPivot": [
@@ -13,12 +13,12 @@
     475
   ],
   "eyeLCenter": [
-    905,
-    326
+    908,
+    318
   ],
   "eyeRCenter": [
     820,
-    326
+    333
   ],
   "mouthCenter": [
     869,
@@ -576,5 +576,8 @@
       "opacity": 1
     }
   ],
-  "bust": false
+  "bust": false,
+  "faceTurn": {
+    "chinHeight": 1.3
+  }
 }
