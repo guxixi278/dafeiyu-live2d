@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "dafeiyu-normal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "canvasWidth": 1752,
   "canvasHeight": 2336,
   "headPivot": [
@@ -24,7 +24,6 @@
     869,
     386
   ],
-  "bust": true,
   "parts": [
     {
       "id": "back_hair",
@@ -576,5 +575,6 @@
       "visible": true,
       "opacity": 1
     }
-  ]
+  ],
+  "bust": false
 }
